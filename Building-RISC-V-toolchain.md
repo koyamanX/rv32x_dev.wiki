@@ -47,3 +47,6 @@ cd $_
 ../configure --prefix=/opt/riscv --with-isa=RV32IM --with-priv=MU --enable-commitlog=yes
 sudo make install -j $(nproc)
 ```
+
+### Build toolchain with Docker
+You can use Dockerfile at https://github.com/koyamanX/rv32x_dev/blob/master/Dockerfile
