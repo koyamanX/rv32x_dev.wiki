@@ -2,6 +2,6 @@
 
 ### About This Project
 Implementation of RV32IMAC (with M, S and U privileged mode supports) in NSL   
-See [Current Status](https://github.com/koyamanX/rv32x_dev/)
+See [Current Status](https://github.com/koyamanX/rv32x_dev/STATUS)
 ### About This Wiki
-This wiki serves as places where survey information locates.
+This wiki serves as places where information about this projects, RISC-V locates.
