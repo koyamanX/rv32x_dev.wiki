@@ -49,4 +49,4 @@ sudo make install -j $(nproc)
 ```
 
 ### Build toolchain with Docker
-You can use Dockerfile at https://github.com/koyamanX/rv32x_dev/blob/master/Dockerfile
+You can use [Dockerfile](https://github.com/koyamanX/rv32x_dev/blob/master/Dockerfile) in project directory.
