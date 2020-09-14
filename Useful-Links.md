@@ -8,6 +8,7 @@
   - DOI:https://doi.org/10.1109/TC.1979.1675439
 - [プロセッサのメモリコンシステンシモデルについて](https://msyksphinz.hatenablog.com/entry/2018/06/15/040000)
 - Gharachorloo, Kourosh & Gupta, Anoop & Hennessy, John. (1995). Two Techniques to Enhance the Performance of Memory Consistency Models. 
+- Sarita Adve and Mark Hill. Weak ordering - A new definition. In Proceedings of the 17th Annual International Symposium on Computer Architecture, pages 2–14, May 1990.
 #### Sequential consistency
 - Goodman, James. (2000). Cache Consistency And Sequential Consistency. 
 - L. Lamport, "How to make a correct multiprocess program execute correctly on a multiprocessor," in IEEE Transactions on Computers, vol. 46, no. 7, pp. 779-782, July 1997, doi: 10.1109/12.599898.
