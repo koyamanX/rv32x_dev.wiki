@@ -2,7 +2,7 @@
 ## Useful Links
 
 ### Memory consistency models
-
+---
 - RISC-V ISA Specification, Chapter 14 RVWMO Memory Consistency Model, Version 2.0, pp.83-94
 - L. Lamport. 1979. How to Make a Multiprocessor Computer That Correctly Executes Multiprocess Programs. IEEE Trans. Comput. 28, 9 (September 1979), 690–691. 
   - DOI:https://doi.org/10.1109/TC.1979.1675439
