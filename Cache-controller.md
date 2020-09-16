@@ -15,3 +15,5 @@
 ### Cache<->Processor interface
 ### Cache<->Memory controller interface
 ### Finite-State machine of cache controller
+![cache_controller_state_transition_diagram](https://user-images.githubusercontent.com/36282396/93281669-851dbe80-f807-11ea-9f48-4b40ff08cb82.png)
+
