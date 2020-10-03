@@ -1,3 +1,5 @@
 [test](https://github.com/koyamanX/rv32x_dev/wiki/test)  
 [Building-RISC-V-toolchain](https://github.com/koyamanX/rv32x_dev/wiki/Building-RISC-V-toolchain)  
+[Porting-newlib-system-calls-to-the-rv32x_dev-platform](https://github.com/koyamanX/rv32x_dev/wiki/Porting-newlib-system-calls-to-the-rv32x_dev-platform)  
+[Cache-controller](https://github.com/koyamanX/rv32x_dev/wiki/Cache-controller)  
 [Useful Links](https://github.com/koyamanX/rv32x_dev/wiki/Useful-links)  
