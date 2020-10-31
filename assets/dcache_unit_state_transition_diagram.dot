@@ -1,0 +1,25 @@
+digraph dcache_unit_state_transition_diagram {
+	//rankdir=LR;
+	graph [rankdir=TB]
+	node [shape = circle];
+	empty [label = "" shape = plaintext];
+	empty -> idle [label = ""];
+	idle -> idle;
+	idle -> compare_tag [label = "(read || write) && TLB hit"];
+	idle -> page_table_walk [label = "(read || write) && TLB miss"];
+	idle -> flush_cache [label = "flush"];
+	idle -> flush_tlb [label = "flush_tlb"];
+	compare_tag -> idle [label = "cache hit"];
+	compare_tag -> allocate [label = "cache miss && cache clean"];
+	compare_tag -> writeback [label = "cache miss && cache dirty"];
+	page_table_walk -> compare_tag [label = "pte_valid"];
+	page_table_walk -> page_table_walk [label = "!pte_valid"];
+	allocate -> allocate [label = "!dmem_valid"];
+	allocate -> compare_tag [label = "dmem_valid"];
+	writeback -> allocate [label = "dmem_valid"];
+	writeback -> writeback [label = "!dmem_valid"];
+	flush_cache -> idle [label = "flush_cache_cnt == 256"];
+	flush_cache -> flush_cache [label = "flush_cache_cnt < 255"];
+	flush_tlb -> idle [label = "flush_tlb_cnt == 32"];
+	flush_tlb -> flush_tlb [label = "flush_tlb_cnt < 31"];
+}
