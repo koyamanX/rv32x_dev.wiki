@@ -19,8 +19,8 @@ digraph dcache_unit_state_transition_diagram {
 	writeback -> allocate [label = "dmem_valid && !flushing"];
 	writeback -> flush_cache [label = "dmem_valid && flushing"];
 	writeback -> writeback [label = "!dmem_valid"];
-	flush_cache -> idle [label = "flush_cache_cnt == 256"];
-	flush_cache -> writeback [label = "flush_cache_cnt < 255"];
+	flush_cache -> idle [label = "flush_cache_cnt == 512"];
+	flush_cache -> writeback [label = "flush_cache_cnt < 511"];
 	flush_tlb -> idle [label = "flush_tlb_cnt == 32"];
 	flush_tlb -> flush_tlb [label = "flush_tlb_cnt < 31"];
 }
