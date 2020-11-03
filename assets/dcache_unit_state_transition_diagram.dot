@@ -7,8 +7,8 @@ digraph dcache_unit_state_transition_diagram {
 	idle -> idle;
 	idle -> compare_tag [label = "(read || write) && TLB hit"];
 	idle -> page_table_walk [label = "(read || write) && TLB miss"];
-	idle -> flush_cache [label = "flush"];
-	idle -> flush_tlb [label = "flush_tlb"];
+	idle -> flush_cache [label = "cache_flush"];
+	idle -> flush_tlb [label = "tlb_flush"];
 	compare_tag -> idle [label = "cache hit"];
 	compare_tag -> allocate [label = "cache miss && cache clean"];
 	compare_tag -> writeback [label = "cache miss && cache dirty"];
@@ -19,8 +19,8 @@ digraph dcache_unit_state_transition_diagram {
 	writeback -> allocate [label = "dmem_valid && !flushing"];
 	writeback -> flush_cache [label = "dmem_valid && flushing"];
 	writeback -> writeback [label = "!dmem_valid"];
-	flush_cache -> idle [label = "flush_cache_cnt == 512"];
-	flush_cache -> writeback [label = "flush_cache_cnt < 511"];
-	flush_tlb -> idle [label = "flush_tlb_cnt == 32"];
-	flush_tlb -> flush_tlb [label = "flush_tlb_cnt < 31"];
+	flush_cache -> idle [label = "cache_flush_cnt == 512"];
+	flush_cache -> writeback [label = "cache_flush_cnt < 511"];
+	flush_tlb -> idle [label = "tlb_flush_cnt == 32"];
+	flush_tlb -> flush_tlb [label = "tlb_flush_cnt < 31"];
 }
