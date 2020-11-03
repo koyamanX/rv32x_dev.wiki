@@ -7,7 +7,7 @@
 - Write allocate
 - LRU replacement
 - 128 bits / block
-- 16 bytes * 128 blocks * 2 way -> Cache size 4 KiB
+- 16 bytes * 256 blocks * 2 way -> Cache size 8 KiB
 - valid, dirty bits / block
 
 ### TLB

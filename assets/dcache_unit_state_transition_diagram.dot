@@ -16,10 +16,11 @@ digraph dcache_unit_state_transition_diagram {
 	page_table_walk -> page_table_walk [label = "!pte_valid"];
 	allocate -> allocate [label = "!dmem_valid"];
 	allocate -> compare_tag [label = "dmem_valid"];
-	writeback -> allocate [label = "dmem_valid"];
+	writeback -> allocate [label = "dmem_valid && !flushing"];
+	writeback -> flush_cache [label = "dmem_valid && flushing"];
 	writeback -> writeback [label = "!dmem_valid"];
 	flush_cache -> idle [label = "flush_cache_cnt == 256"];
-	flush_cache -> flush_cache [label = "flush_cache_cnt < 255"];
+	flush_cache -> writeback [label = "flush_cache_cnt < 255"];
 	flush_tlb -> idle [label = "flush_tlb_cnt == 32"];
 	flush_tlb -> flush_tlb [label = "flush_tlb_cnt < 31"];
 }
